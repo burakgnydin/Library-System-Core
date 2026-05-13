@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|c:\\users\\admin\\source\\repos\\projects\\librarysystem_core\\librarysystem_core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|solutionrelative:librarysystem_core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|c:\\users\\admin\\source\\repos\\projects\\librarysystem_core\\librarysystem_core\\validations\\validations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|solutionrelative:librarysystem_core\\validations\\validations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|c:\\users\\admin\\source\\repos\\projects\\librarysystem_core\\librarysystem_core\\controllers\\librarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|solutionrelative:librarysystem_core\\controllers\\librarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|c:\\users\\admin\\source\\repos\\projects\\librarysystem_core\\librarysystem_core\\interfaces\\ilibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|solutionrelative:librarysystem_core\\interfaces\\ilibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|c:\\users\\admin\\source\\repos\\projects\\librarysystem_core\\librarysystem_core\\interfaces\\istudentaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|solutionrelative:librarysystem_core\\interfaces\\istudentaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|c:\\users\\admin\\source\\repos\\projects\\librarysystem_core\\librarysystem_core\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|solutionrelative:librarysystem_core\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|c:\\users\\admin\\source\\repos\\projects\\librarysystem_core\\librarysystem_core\\types\\itemtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|solutionrelative:librarysystem_core\\types\\itemtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|c:\\users\\admin\\source\\repos\\projects\\librarysystem_core\\librarysystem_core\\concretes\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|solutionrelative:librarysystem_core\\concretes\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|c:\\users\\admin\\source\\repos\\projects\\librarysystem_core\\librarysystem_core\\bases\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|solutionrelative:librarysystem_core\\bases\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|c:\\users\\admin\\source\\repos\\projects\\librarysystem_core\\librarysystem_core\\abstracts\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E318AFED-B369-4932-AC68-7493BD786067}|LibrarySystem_core\\LibrarySystem_core.csproj|solutionrelative:librarysystem_core\\abstracts\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Validations.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Validations\\Validations.cs",
+              "RelativeDocumentMoniker": "LibrarySystem_core\\Validations\\Validations.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Validations\\Validations.cs",
+              "RelativeToolTip": "LibrarySystem_core\\Validations\\Validations.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-25T12:31:23.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ItemType.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Types\\ItemType.cs",
+              "RelativeDocumentMoniker": "LibrarySystem_core\\Types\\ItemType.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Types\\ItemType.cs",
+              "RelativeToolTip": "LibrarySystem_core\\Types\\ItemType.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T13:05:07.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LibraryController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Controllers\\LibraryController.cs",
+              "RelativeDocumentMoniker": "LibrarySystem_core\\Controllers\\LibraryController.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Controllers\\LibraryController.cs",
+              "RelativeToolTip": "LibrarySystem_core\\Controllers\\LibraryController.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAwDYAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-07T12:35:35.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Program.cs",
+              "RelativeDocumentMoniker": "LibrarySystem_core\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Program.cs",
+              "RelativeToolTip": "LibrarySystem_core\\Program.cs",
+              "ViewState": "AQIAAGMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-07T12:33:03.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "LibrarySystem_core\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "LibrarySystem_core\\Controllers\\StudentController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-07T12:34:24.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IStudentAction.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Interfaces\\IStudentAction.cs",
+              "RelativeDocumentMoniker": "LibrarySystem_core\\Interfaces\\IStudentAction.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Interfaces\\IStudentAction.cs",
+              "RelativeToolTip": "LibrarySystem_core\\Interfaces\\IStudentAction.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-07T12:33:48.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Concretes\\Book.cs",
+              "RelativeDocumentMoniker": "LibrarySystem_core\\Concretes\\Book.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Concretes\\Book.cs",
+              "RelativeToolTip": "LibrarySystem_core\\Concretes\\Book.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-07T12:33:15.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ILibrary.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Interfaces\\ILibrary.cs",
+              "RelativeDocumentMoniker": "LibrarySystem_core\\Interfaces\\ILibrary.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Interfaces\\ILibrary.cs",
+              "RelativeToolTip": "LibrarySystem_core\\Interfaces\\ILibrary.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-07T12:32:25.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Bases\\Student.cs",
+              "RelativeDocumentMoniker": "LibrarySystem_core\\Bases\\Student.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Bases\\Student.cs",
+              "RelativeToolTip": "LibrarySystem_core\\Bases\\Student.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-07T12:32:07.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Library.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Abstracts\\Library.cs",
+              "RelativeDocumentMoniker": "LibrarySystem_core\\Abstracts\\Library.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PROJECTS\\LibrarySystem_core\\LibrarySystem_core\\Abstracts\\Library.cs",
+              "RelativeToolTip": "LibrarySystem_core\\Abstracts\\Library.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABUAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-07T12:32:00.258Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

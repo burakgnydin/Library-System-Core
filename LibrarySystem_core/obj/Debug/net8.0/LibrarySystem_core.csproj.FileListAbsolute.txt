@@ -1,0 +1,14 @@
+C:\Users\admin\source\repos\LibrarySystem_core\LibrarySystem_core\obj\Debug\net8.0\LibrarySystem_core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\source\repos\LibrarySystem_core\LibrarySystem_core\obj\Debug\net8.0\LibrarySystem_core.AssemblyInfoInputs.cache
+C:\Users\admin\source\repos\LibrarySystem_core\LibrarySystem_core\obj\Debug\net8.0\LibrarySystem_core.AssemblyInfo.cs
+C:\Users\admin\source\repos\LibrarySystem_core\LibrarySystem_core\obj\Debug\net8.0\LibrarySystem_core.csproj.CoreCompileInputs.cache
+C:\Users\admin\source\repos\LibrarySystem_core\LibrarySystem_core\bin\Debug\net8.0\LibrarySystem_core.exe
+C:\Users\admin\source\repos\LibrarySystem_core\LibrarySystem_core\bin\Debug\net8.0\LibrarySystem_core.deps.json
+C:\Users\admin\source\repos\LibrarySystem_core\LibrarySystem_core\bin\Debug\net8.0\LibrarySystem_core.runtimeconfig.json
+C:\Users\admin\source\repos\LibrarySystem_core\LibrarySystem_core\bin\Debug\net8.0\LibrarySystem_core.dll
+C:\Users\admin\source\repos\LibrarySystem_core\LibrarySystem_core\bin\Debug\net8.0\LibrarySystem_core.pdb
+C:\Users\admin\source\repos\LibrarySystem_core\LibrarySystem_core\obj\Debug\net8.0\LibrarySystem_core.dll
+C:\Users\admin\source\repos\LibrarySystem_core\LibrarySystem_core\obj\Debug\net8.0\refint\LibrarySystem_core.dll
+C:\Users\admin\source\repos\LibrarySystem_core\LibrarySystem_core\obj\Debug\net8.0\LibrarySystem_core.pdb
+C:\Users\admin\source\repos\LibrarySystem_core\LibrarySystem_core\obj\Debug\net8.0\LibrarySystem_core.genruntimeconfig.cache
+C:\Users\admin\source\repos\LibrarySystem_core\LibrarySystem_core\obj\Debug\net8.0\ref\LibrarySystem_core.dll
